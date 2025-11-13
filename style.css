@@ -114,7 +114,7 @@ button:hover {
 }
 
 footer{
-    padding: 20px;
+    padding: 40px;
     background-color: var(--color1);
     border-top: 2px solid var(--color3);
     color: white;
